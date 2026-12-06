@@ -1,0 +1,20 @@
+{
+  "name": "pyiges",
+  "package": "pyiges",
+  "version": "1.0.0",
+  "title": "مكتبة pyiges — مكتبة pyiges للغة APL للغة APL",
+  "description": "مكتبة pyiges للغة APL. كلمات عربية للغة APL تلف حزمة pyiges.",
+  "entry": "pyiges_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyiges"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyiges"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyiges"
+}
