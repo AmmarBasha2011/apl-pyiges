@@ -3,7 +3,7 @@
  "package": "pyiges",
  "version": "1.0.0",
  "title": "مكتبة pyiges للغة APL",
- "description": "مكتبة pyiges للغة APL. كلمات عربية للغة APL تلف حزمة pyiges.",
+ "description": "قراءة ملفات CAD بصيغة IGES بأسماء عربية: الكيانات والهندسة.",
  "entry": "pyiges_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
